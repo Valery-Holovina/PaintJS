@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+    }
+    .output {
+      background: #f3f3f3;
+      margin-top: 20px;
+      padding: 10px;
+      border-left: 4px solid #2196F3;
+    }
+    </style>
+</head>
+<body>
+    <!-- <form action="page.php" method="get"></form> -->
+     <form id="myForm" name="myFormName">
+        <fieldset>
+            <legend>Sign up</legend>
+            <label for="name">Name:
+                <input type="text" name="name" required>
+            </label>
+          
+            <label for="email">Email:
+                <input type="email" name="email" required>
+            </label>
+            
+            <label for="subscribe">Subscribe:
+                <input type="checkbox" name="subscribe" >
+            </label>
+            
+             <label for="sex">Sex:
+                <input type="radio" name="sex" value="male" > Male
+                 <input type="radio" name="sex" value="female" > Female
+            </label>
+            
+             <label for="country">Country:
+                <select name="country" >
+                    <option value="Ukraine">Ukraine</option>
+                    <option value="France">France</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Poland">Poland</option>
+                </select>
+            </label>
+           
+             <label for="comments">Comments:
+                <textarea name="comments"></textarea>
+            </label>
+           
+            <button type="submit">Send</button>
+            <button type="reset">Clear</button>
+        </fieldset>
+     </form>
+
+
+     <div class="output" id="output">
+        
+     </div>
+    <script src="script.js"></script>
+</body>
+</html>
